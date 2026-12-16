@@ -1,0 +1,27 @@
+name: 要望
+description: こうしてほしい・こんな機能がほしい
+title: "[要望] "
+labels: ["要望"]
+body:
+  - type: markdown
+    attributes:
+      value: 書いた内容は誰でも見られます。メールアドレスなどの個人情報は書かないでください。
+  - type: dropdown
+    id: app
+    attributes:
+      label: アプリ
+      options:
+        - 1つしか設定できない目覚まし時計
+        - アイコンチェッカー
+        - よみあげ単語帳
+        - あいろく ~ AI会話記録 ~
+        - いますぐ10分 - 集中タイマー
+        - レッスン帳
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 内容
+    validations:
+      required: true

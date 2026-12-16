@@ -1,0 +1,42 @@
+name: 不具合の報告
+description: 動かない・おかしいところ
+title: "[不具合] "
+labels: ["不具合"]
+body:
+  - type: markdown
+    attributes:
+      value: 書いた内容は誰でも見られます。メールアドレスなどの個人情報は書かないでください。
+  - type: dropdown
+    id: app
+    attributes:
+      label: アプリ
+      options:
+        - 1つしか設定できない目覚まし時計
+        - アイコンチェッカー
+        - よみあげ単語帳
+        - あいろく ~ AI会話記録 ~
+        - いますぐ10分 - 集中タイマー
+        - レッスン帳
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 起きたこと
+      description: どの画面で何をしたら、どうなったか
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 本来どうなってほしいか
+  - type: input
+    id: version
+    attributes:
+      label: アプリのバージョン
+      description: 分かれば（App Storeのアプリのページの「バージョン履歴」で確認できます）
+  - type: input
+    id: device
+    attributes:
+      label: iPhoneの機種・iOSのバージョン
+      description: 分かれば（例：iPhone 14 / iOS 26.2）
